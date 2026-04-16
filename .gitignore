@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+temp/
+output/
+logs.txt
+log.txt
+test_ollama.py
