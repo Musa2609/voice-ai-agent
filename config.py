@@ -1,0 +1,4 @@
+OUTPUT_DIR = "output"
+TEMP_DIR = "temp"
+OLLAMA_URL = "http://localhost:11434/api/generate"
+MODEL_NAME = "llama3"
